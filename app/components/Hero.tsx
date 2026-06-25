@@ -7,7 +7,7 @@ const stats = [
   { value: "99/100", label: "Capstone Score" },
   { value: "87.34", label: "GPA (out of 100)" },
   { value: "2", label: "Real Projects" },
-  { value: "4+", label: "Languages" },
+  { value: "4+", label: "Tech Stacks" },
 ];
 
 export default function Hero() {
